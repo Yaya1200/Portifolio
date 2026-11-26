@@ -6,8 +6,8 @@ export function Skills() {
     {
       title: 'Frontend',
       skills: [
-        { name: 'Html5' },
-        { name: 'Css3' },
+        { name: 'HTML5' },
+        { name: 'CSS3' },
         { name: 'React' },
         { name: 'Next.js' },
         { name: 'TypeScript' },
@@ -15,10 +15,23 @@ export function Skills() {
       ],
     },
     {
+      title: 'Programming',
+      skills: [
+        { name: 'Python' },
+        { name: 'Java' },
+        { name: 'C++' },
+        { name: 'JavaScript' },
+        { name: 'SQL' },
+      ],
+    },
+    {
       title: 'Backend',
       skills: [
-        { name: 'Node.js / Express'},
-        { name: 'PostgreSQL'},
+        { name: 'Node.js / Express' },
+        { name: 'NestJS' },
+        { name: 'REST APIs' },
+        { name: 'API Development' },
+        { name: 'PostgreSQL' },
         { name: 'MongoDB' },
         { name: 'Supabase' },
       ],
@@ -26,10 +39,15 @@ export function Skills() {
     {
       title: 'Tools & Others',
       skills: [
-        { name: 'Git / GitHub'},
-        { name: 'Docker'},
-        { name: 'AWS / Cloud' },
-        { name: 'Figma / Design' },
+        { name: 'Git / GitHub' },
+        { name: 'Docker' },
+        { name: 'Prisma' },
+        { name: 'Vercel' },
+        { name: 'Render' },
+        { name: 'Authentication' },
+        { name: 'Role-Based Access Control' },
+        { name: 'Data Structures and Algorithms' },
+        { name: 'Object-Oriented Programming' },
       ],
     },
   ];
@@ -84,7 +102,29 @@ export function Skills() {
           ))}
         </div>
 
-    
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.4 }}
+          className="mt-12"
+        >
+          <div className="relative group">
+            <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/10 to-blue-500/10 rounded-2xl blur-xl" />
+            <div className="relative p-8 bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-2xl group-hover:border-cyan-500/50 transition-all">
+              <p className="text-sm font-medium text-cyan-400 mb-2">Certification · July 2025</p>
+              <h3 className="text-xl font-bold text-white mb-2">
+                JavaScript Algorithms and Data Structures
+              </h3>
+              <p className="text-slate-300 font-medium mb-3">freeCodeCamp</p>
+              <p className="text-slate-400 leading-relaxed">
+                Completed approximately 300 hours of coursework covering JavaScript programming,
+                algorithms, and data structures.
+              </p>
+            </div>
+          </div>
+        </motion.div>
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
