@@ -5,13 +5,14 @@ import { Projects } from './components/Projects';
 import { Skills } from './components/Skills';
 import { Contact } from './components/Contact';
 import { Navigation } from './components/Navigation';
+import { Experience } from './components/Experience';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState('home');
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'about', 'projects', 'skills', 'contact'];
+      const sections = ['home', 'about', 'experience', 'projects', 'skills', 'contact'];
       const scrollPosition = window.scrollY + 100;
 
       for (const section of sections) {
@@ -35,6 +36,7 @@ export default function App() {
       <Navigation activeSection={activeSection} />
       <Hero />
       <About />
+      <Experience />
       <Projects />
       <Skills />
       <Contact />

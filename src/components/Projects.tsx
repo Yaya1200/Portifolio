@@ -8,64 +8,64 @@ export function Projects() {
 
  const projects = [
   {
-    title: "Planner App",
+    title: "Collaborative Work Management Platform",
     category: "fullstack",
     description:
-      "Productivity planner application with authentication and task scheduling system.",
-    image: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80",
-    tags: ["JavaScript", "HTML", "CSS", "Next.js", "Node.js", "Express.js", "Mongodb", "Postgres", "REST Api"],
-    githubLink: "https://github.com/Yaya1200/planner",
-    liveLink: "https://planner-teal-iota.vercel.app/",
+      "A full-stack project and team management application with secure authentication, role-based access control, workspaces, invitations, task assignment, progress tracking, and separate administrator, project manager, and developer dashboards.",
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
+    tags: ["React", "TypeScript", "Vite", "Express.js", "MySQL"],
+    githubLink: "https://github.com/Yaya1200/collaborative_work_management",
+    liveLink: "https://collaborativeworkmanagement-psi.vercel.app/login",
   },
   {
-    title: "Mental Health Support Platform",
+    title: "SysNext – System Management Platform",
     category: "fullstack",
     description:
-      "A psychology-focused platform where individuals who feel lonely can talk, share ideas, express emotions, and receive supportive responses in a safe environment.",
-    image: "https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=800&q=80",
-    tags: ["JavaScript", "HTML", "CSS", "React.js", "Node.js", "Express.js", "Mongodb", "Postgres", "REST Api"],
-    githubLink: "https://github.com/Yaya1200/Health-Care-Project",
-    liveLink: "https://health-care-project-dun.vercel.app/",
+      "A web-based system management application featuring user registration, authentication, Supabase database integration, and an analytics dashboard for managing and visualizing system data.",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    tags: ["Next.js", "TypeScript", "Supabase"],
+    githubLink: "https://github.com/Yaya1200/sysnext",
+    liveLink: "https://sysnext-weld.vercel.app/",
   },
   {
-    title: "Full Stack Note Taking App",
+    title: "Mini Multi-Tenant Property Listing Platform",
     category: "fullstack",
     description:
-      "Secure note-taking system with CRUD functionality and user-based data management.",
-    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-    tags: ["JavaScript", "HTML", "CSS", "Node.js", "Express.js", "Mongodb", "Postgres", "REST Api"],
-    githubLink: "https://github.com/Yaya1200/My-Full-Stack-App",
-    liveLink: "https://my-full-stack-app-nu.vercel.app/",
+      "A multi-tenant property platform with JWT authentication, role-based access, property publishing, image uploads, search and filtering, favorites, owner contact, analytics, and an administrative dashboard.",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80",
+    tags: ["Next.js", "React", "TypeScript", "NestJS", "PostgreSQL", "Supabase"],
+    githubLink: "https://github.com/Yaya1200/Mini-property-listing-platform",
+    liveLink: "https://mini-property-listing-platform-eight.vercel.app",
   },
   {
-    title: "Full Stack Blog Website",
+    title: "Helpdesk Ticket Management System",
     category: "fullstack",
     description:
-      "Blog platform with user authentication, post creation, editing and dynamic content rendering.",
-    image: "https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=80",
-    tags: ["JavaScript", "HTML", "CSS", "Node.js", "Express.js", "Mongodb", "Postgres", "REST Api"],
-    githubLink: "https://github.com/Yaya1200/my-blog-with-next",
-    liveLink: "https://my-blog-with-next-w61v.vercel.app/",
+      "An employee support system with JWT authentication, role-based access, ticket workflows, assignments, priorities, comments, activity tracking, filtering, and dedicated manager, technical staff, and employee dashboards.",
+    image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=80",
+    tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+    githubLink: "https://github.com/Yaya1200/helpdesk-ticket-system",
+    liveLink: "https://helpdesk-ticket-system-psi.vercel.app",
   },
   {
-    title: "Todo List App",
+    title: "Mini E-commerce Application",
     category: "web",
     description:
-      "Task management application with full CRUD operations and local storage persistence.",
-    image: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=80",
-    tags: ["JavaScript", "HTML", "CSS", "Node.js", "Express.js", "Mongodb", "Postgres", "REST Api"],
-    githubLink: "https://github.com/Yaya1200/todo-list",
-    liveLink: "https://simple1-todolist.netlify.app/",
+      "A responsive e-commerce application for browsing products, managing a shopping cart, and maintaining products through a streamlined React interface.",
+    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+    tags: ["React", "JavaScript", "Vite"],
+    githubLink: "https://github.com/Yaya1200/My-Mini-E-commerce-App",
+    liveLink: "https://my-mini-e-commerce-app.vercel.app",
   },
   {
-    title: "Mini E-Commerce App",
+    title: "Planner – Notes Management Application",
     category: "fullstack",
     description:
-      "Lightweight online store with cart functionality and product listing.",
-    image: "https://plus.unsplash.com/premium_photo-1670863088251-500151f2117b?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    tags: ["JavaScript", "HTML", "CSS"],
-    githubLink: "https://github.com/Yaya1200/My-Mini-E-commerce-App",
-    liveLink: "https://my-mini-e-commerce-app.vercel.app/",
+      "A full-stack notes application with a notes interface, API endpoints for creating and retrieving notes, server-side Supabase integration, persistent database storage, and sample-note fallback.",
+    image: "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+    tags: ["Next.js", "TypeScript", "Supabase"],
+    githubLink: "https://github.com/Yaya1200/planner",
+    liveLink: "https://planner-teal-iota.vercel.app",
   },
 ];
 
@@ -97,7 +97,7 @@ export function Projects() {
             </span>
           </h2>
           <p className="text-slate-400 max-w-2xl mx-auto">
-            A selection of my recent work across web development, mobile apps, and design
+            A selection of full-stack applications across project management, system analytics, property listings, support workflows, e-commerce, and notes.
           </p>
         </motion.div>
 

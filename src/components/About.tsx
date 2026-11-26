@@ -59,7 +59,6 @@ export function About() {
             <div className="relative inline-block group">
               <img
                 src="./yaredimage.jpg"
-                className="w-72 h-72 md:w-80 md:h-80 object-cover object-top rounded-2xl"
                 className="w-80 h-[26rem] md:w-96 md:h-[26rem] object-cover object-top rounded-2xl"
                 alt="Yared"
               />
@@ -90,7 +89,7 @@ export function About() {
             <div className="flex gap-4">
               <div className="text-center">
                 <div className="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-                  3+
+                  4+
                 </div>
                 <div className="text-sm text-slate-400">Years Experience</div>
               </div>
