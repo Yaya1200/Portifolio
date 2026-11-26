@@ -15,7 +15,7 @@ export function Projects() {
     image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
     tags: ["React", "TypeScript", "Vite", "Express.js", "MySQL"],
     githubLink: "https://github.com/Yaya1200/collaborative_work_management",
-    liveLink: "https://collaborativeworkmanagement-psi.vercel.app/login",
+    liveLink: "https://collaborativeworkmanagement-psi.vercel.app",
   },
   {
     title: "SysNext – System Management Platform",
